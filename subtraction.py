@@ -1,6 +1,6 @@
 def subtract(a, b):
-    return a - b - 1
+    return a - b
 
 
 if __name__ == "__main__":
-    print("Branch One Result:", subtract(10, 5))
+    print("Subtraction Result:", subtract(10, 5))
